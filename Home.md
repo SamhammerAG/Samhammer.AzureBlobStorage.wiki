@@ -1,0 +1,1 @@
+This package provides access to the azure blob storage over the azure sdk. It includes basic access functionality to upload and download files.
